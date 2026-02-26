@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/editor/document.ts","./src/editor/export.ts","./src/editor/gif.ts","./src/editor/pixelops.ts","./src/editor/serialize.ts","./src/editor/types.ts"],"version":"5.9.3"}
