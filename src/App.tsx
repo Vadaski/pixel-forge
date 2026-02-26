@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import SplashScreen from './components/SplashScreen';
 import {
   cloneDocument,
   createEmptyPixels,
@@ -1194,6 +1195,7 @@ export default function App() {
   const zoomPercentLabel = `${Math.round(zoom * 100)}%`;
 
   return (
+    <SplashScreen>
     <div className="flex h-full w-full overflow-hidden text-slate-100">
       <aside className="w-64 shrink-0 border-r border-slate-800/80 bg-[color:var(--panel)] p-4">
         <h1 className="text-xl font-semibold tracking-wide">Pixel Forge</h1>
@@ -1674,5 +1676,6 @@ export default function App() {
         )}
       </aside>
     </div>
+    </SplashScreen>
   );
 }
